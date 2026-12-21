@@ -4,7 +4,7 @@
 | --- | --- | --- | --- |
 | [ace](https://github.com/ajaxorg/ace) | `1.45.2` | 47% (20/43) | 23 |
 | [chroma](https://github.com/alecthomas/chroma) | `v2.14.0` | 60% (27/45) | 18 |
-| [highlightjs](https://github.com/highlightjs/highlight.js) | `11.12.0` | 80% (32/40) | 8 |
+| [highlightjs](https://github.com/highlightjs/highlight.js) | `11.13.0` | 92% (37/40) | 3 |
 | [prism](https://github.com/PrismJS/prism) | `1.30.0` | 76% (34/45) | 11 |
 | [pygments](https://github.com/pygments/pygments) | `2.21.0` | 80% (35/44) | 9 |
 
@@ -36,11 +36,11 @@
 
 | feature | since | ace | chroma | highlightjs | prism | pygments |
 | --- | --- | --- | --- | --- | --- | --- |
-| [predeclared type `any`](https://go.dev/ref/spec#Predeclared_identifiers) | 1.18 | ✅ | ❌ | ❌ | ❌ | ✅ |
-| [predeclared type `comparable`](https://go.dev/ref/spec#Predeclared_identifiers) | 1.18 | ✅ | ❌ | ❌ | ❌ | ✅ |
-| [builtin `clear`](https://go.dev/ref/spec#Clear) | 1.21 | ✅ | ✅ | ❌ | 🟡 | ✅ |
-| [builtin `min`](https://go.dev/ref/spec#Min_and_max) | 1.21 | ✅ | ✅ | ❌ | 🟡 | ✅ |
-| [builtin `max`](https://go.dev/ref/spec#Min_and_max) | 1.21 | ✅ | ✅ | ❌ | 🟡 | ✅ |
+| [predeclared type `any`](https://go.dev/ref/spec#Predeclared_identifiers) | 1.18 | ✅ | ❌ | ✅ | ❌ | ✅ |
+| [predeclared type `comparable`](https://go.dev/ref/spec#Predeclared_identifiers) | 1.18 | ✅ | ❌ | ✅ | ❌ | ✅ |
+| [builtin `clear`](https://go.dev/ref/spec#Clear) | 1.21 | ✅ | ✅ | ✅ | 🟡 | ✅ |
+| [builtin `min`](https://go.dev/ref/spec#Min_and_max) | 1.21 | ✅ | ✅ | ✅ | 🟡 | ✅ |
+| [builtin `max`](https://go.dev/ref/spec#Min_and_max) | 1.21 | ✅ | ✅ | ✅ | 🟡 | ✅ |
 | [`~T` in a type constraint](https://go.dev/ref/spec#General_interfaces) | 1.18 | ✅ | ✅ | ◦ | ❌ | ✅ |
 
 ## java
